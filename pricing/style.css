@@ -4,3 +4,6 @@ body { margin: 0; background: #f8f6f0; color: #242320; font-family: system-ui, s
 .plan { background: #fff; border: 1px solid #e4ddd0; border-radius: 10px; padding: 22px; }
 .price { font-size: 1.5rem; font-weight: 700; margin: 8px 0 14px; }
 ul { padding-left: 18px; color: #555; line-height: 1.7; }
+
+.plan.featured { border: 2px solid #2c6e49; background: #fcfdf9; }
+.bill-toggle { display: inline-flex; gap: 8px; align-items: center; color: #5c584f; cursor: pointer; }
