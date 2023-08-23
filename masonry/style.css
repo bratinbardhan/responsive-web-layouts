@@ -4,3 +4,6 @@ body { margin: 0; background: #f8f6f0; font-family: system-ui, sans-serif; color
 .brick { break-inside: avoid; margin-bottom: 14px; border-radius: 10px; display: grid; place-items: center; font-weight: 600; cursor: pointer; }
 @media (max-width: 720px) { .masonry { column-count: 2; } }
 @media (max-width: 460px) { .masonry { column-count: 1; } }
+
+.preview { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); display: grid; place-items: center; color: #fff; font-size: 1.4rem; }
+.preview.hidden { display: none; }
