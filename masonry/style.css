@@ -1,0 +1,6 @@
+body { margin: 0; background: #f8f6f0; font-family: system-ui, sans-serif; color: #242320; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px; }
+.masonry { column-count: 3; column-gap: 14px; }
+.brick { break-inside: avoid; margin-bottom: 14px; border-radius: 10px; display: grid; place-items: center; font-weight: 600; cursor: pointer; }
+@media (max-width: 720px) { .masonry { column-count: 2; } }
+@media (max-width: 460px) { .masonry { column-count: 1; } }
