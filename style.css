@@ -1,0 +1,5 @@
+body { margin: 0; background: #f8f6f0; font-family: system-ui, sans-serif; color: #242320; padding: 32px 18px; }
+.hub { max-width: 680px; margin: 0 auto; }
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.links a { background: #fff; border: 1px solid #e4ddd0; border-radius: 10px; padding: 16px; text-decoration: none; color: #2c6e49; font-weight: 600; }
+.links a:hover { border-color: #2c6e49; }
